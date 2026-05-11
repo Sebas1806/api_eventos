@@ -3,7 +3,7 @@
  * Consume la API de Eventos Barranquilla y renderiza las tarjetas
  */
 
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "/api";
 
 // ─── Estado global ────────────────────────────────────────────────
 let todosLosEventos = [];
